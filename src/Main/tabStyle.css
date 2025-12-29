@@ -1,0 +1,53 @@
+/* Tab styling */
+.tab-pane { /* Background a dekhai jacche na*/
+    -fx-background-color: #ffffff; /* Match the AnchorPane color */
+    -fx-border-color: transparent; /* Remove border */
+}
+
+/* Tab header styling */
+.tab-header-background {
+    -fx-background-color: #f0f0f0; /* Match the background of AnchorPane */
+}
+
+.tab {
+	-fx-padding: 10;
+	-fx-border-color: #ffffff;
+	-fx-background-color: #FFF0DC;
+	-fx-background-radius:0em;
+}
+
+.tab:selected {
+	-fx-background-color: #ffffff;
+}
+
+/* Tab label styling */
+.tab-label {
+	-fx-text-fill: #333333; /* Optional: Set text color */
+	-fx-font-family: sans-serif;
+	-fx-border-color: transparent;
+}
+
+/* Remove focus border from the tab-label */
+.tab-label:focused {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+/* Optional: Remove focus glow from selected tabs */
+.tab:selected:focused {
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+/* Optional: Remove focus glow for the entire TabPane */
+.tab-pane:focused {
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+/* AnchorPane styling */
+.anchor-pane {
+    -fx-background-color: #ffffff; /* Same background as TabPane */
+}

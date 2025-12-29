@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="490.0" prefWidth="620.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Main.loginCon">
+   <children>
+      <Label fx:id="LabelPass" layoutX="236.0" layoutY="220.0" text="Password">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="TextPass" layoutX="236.0" layoutY="260.0" />
+      <Label fx:id="txt1" layoutX="236.0" layoutY="111.0" text="Club Name:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <TextField fx:id="ClubName" layoutX="236.0" layoutY="166.0" />
+      <Button fx:id="loginButton" layoutX="287.0" layoutY="300.0" mnemonicParsing="false" onAction="#OnLogin" style="-fx-background-color: #F0BB78; -fx-background-radius: 0em; -fx-border-radius: 1; -fx-border-color: #543A14;" text="Login" />
+      <Text fx:id="infofield" layoutX="236.0" layoutY="354.0" strokeType="OUTSIDE" strokeWidth="0.0" />
+      <TabPane fx:id="tabplane" layoutX="14.0" layoutY="14.0" prefHeight="467.0" prefWidth="587.0" stylesheets="@tabStyle.css" tabClosingPolicy="UNAVAILABLE">
+        <tabs>
+          <Tab text="My players">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <TableView fx:id="tableView" layoutX="6.0" layoutY="115.0" prefHeight="290.0" prefWidth="576.0">
+                           <columns>
+                              <TableColumn fx:id="nameColumn" prefWidth="87.20000839233398" text="Name" />
+                              <TableColumn fx:id="clubColumn" prefWidth="84.79998779296875" text="Club" />
+                              <TableColumn fx:id="countryColumn" prefWidth="73.59999084472656" text="Country" />
+                              <TableColumn fx:id="positionColumn" prefWidth="70.39996337890625" text="Position" />
+                              <TableColumn fx:id="salaryColumn" prefWidth="79.20001220703125" text="Salary" />
+                              <TableColumn fx:id="heightColumn" prefWidth="59.199951171875" text="Height" />
+                              <TableColumn fx:id="ageColumn" prefWidth="52.800048828125" text="Age" />
+                              <TableColumn fx:id="numberColumn" prefWidth="65.0" text="Number" />
+                           </columns>
+                        </TableView>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="Sell Players">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <Label fx:id="labelSell" layoutX="14.0" layoutY="54.0" prefHeight="27.0" prefWidth="150.0" text="Enter Player Name:">
+                           <font>
+                              <Font size="17.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="PlayerName" layoutX="15.0" layoutY="100.0" prefHeight="26.0" prefWidth="192.0" />
+                        <Button fx:id="SellButton" layoutX="14.0" layoutY="155.0" mnemonicParsing="false" onAction="#OnSell" prefHeight="35.0" prefWidth="58.0" style="-fx-background-color: #F0BB78; -fx-background-radius: 0em; -fx-border-radius: 1; -fx-border-color: #543A14;" text="Sell" />
+                        <Text fx:id="PlayerSellText" layoutX="173.0" layoutY="89.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="241.33676147460938">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Text>
+                        <Button fx:id="Refresh" layoutX="262.0" layoutY="165.0" mnemonicParsing="false" onAction="#OnRefresh" prefHeight="35.0" prefWidth="63.0" style="-fx-background-color: #F0BB78; -fx-background-radius: 0em; -fx-border-width: 1; -fx-border-color: #543A14;" text="Refresh" />
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+            <Tab text="Buy players">
+              <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <Text layoutX="210.0" layoutY="39.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Transfer Window" wrappingWidth="185.3367919921875">
+                           <font>
+                              <Font size="23.0" />
+                           </font>
+                        </Text>
+                        <TableView fx:id="tableView1" layoutX="6.0" layoutY="147.0" prefHeight="290.0" prefWidth="576.0">
+                           <columns>
+                              <TableColumn fx:id="nameColumn1" prefWidth="87.20000839233398" text="Name" />
+                              <TableColumn fx:id="clubColumn1" prefWidth="84.79998779296875" text="Club" />
+                              <TableColumn fx:id="countryColumn1" prefWidth="73.59999084472656" text="Country" />
+                              <TableColumn fx:id="positionColumn1" prefWidth="70.39996337890625" text="Position" />
+                              <TableColumn fx:id="salaryColumn1" prefWidth="79.20001220703125" text="Salary" />
+                              <TableColumn fx:id="heightColumn1" prefWidth="59.199951171875" text="Height" />
+                              <TableColumn fx:id="ageColumn1" prefWidth="52.800048828125" text="Age" />
+                              <TableColumn fx:id="numberColumn1" prefWidth="65.0" text="Number" />
+                           </columns>
+                        </TableView>
+                        <Label fx:id="playerNBuy" layoutX="14.0" layoutY="29.0" prefHeight="18.0" prefWidth="105.0" text="Player Name:">
+                           <font>
+                              <Font size="18.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="BuyPlayer" layoutX="14.0" layoutY="56.0" />
+                        <Button fx:id="BuyButton" layoutX="14.0" layoutY="101.0" mnemonicParsing="false" onAction="#OnBUY" prefHeight="26.0" prefWidth="64.0" style="-fx-background-color: #F0BB78; -fx-background-radius: 0em; -fx-border-radius: 1; -fx-border-color: #543A14;" text="Buy" />
+                        <Text fx:id="BuyText" layoutX="14.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" wrappingWidth="149.60000000000002">
+                           <font>
+                              <Font size="16.0" />
+                           </font>
+                        </Text>
+                        <Button fx:id="RefreshBuy" layoutX="94.0" layoutY="101.0" mnemonicParsing="false" onAction="#OnRefresh2" style="-fx-background-color: #F0BB78; -fx-background-radius: 0em; -fx-border-radius: 1; -fx-border-color: #543A14;" text="Refresh" />
+                     </children>
+                  </AnchorPane>
+              </content>
+            </Tab>
+        </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>
